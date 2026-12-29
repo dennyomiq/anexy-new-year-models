@@ -1,0 +1,43 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "anexy:xmas_lights",
+      "materials": {
+        "default": "entity_emissive_alpha"
+      },
+      "textures": {
+        "default": "textures/entity/anexy_xmas_lights",
+        "dim": "textures/entity/anexy_xmas_lights_dim"
+      },
+      "geometry": {
+        "default": "geometry.anexy_xmas_lights"
+      },
+      "animations": {
+        "idle": "animation.anexy_xmas_lights.idle"
+      },
+      "scripts": {
+        "initialize": [
+          "v.l=32;",
+          "v.d=0;",
+          "v.n=2;",
+          "v.s=7;"
+        ],
+        "pre_animation": [
+          "v.l=math.max(q.variant,4)*8;",
+          "v.d=(q.mark_variant-24)*8;",
+          "v.n=math.max(2,math.round(v.l/16));",
+          "v.s=v.l*0.07+5;"
+        ],
+        "animate": [
+          "idle"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.anexy_xmas_body",
+        "controller.render.anexy_xmas_a",
+        "controller.render.anexy_xmas_b"
+      ]
+    }
+  }
+}

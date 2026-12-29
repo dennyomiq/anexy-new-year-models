@@ -1,0 +1,20 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "anexy:xmas_canes",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/anexy_xmas_canes"
+      },
+      "geometry": {
+        "default": "geometry.anexy_xmas_canes"
+      },
+      "render_controllers": [
+        "controller.render.anexy_xmas_body"
+      ]
+    }
+  }
+}

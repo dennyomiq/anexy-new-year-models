@@ -1,0 +1,20 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "anexy:xmas_gifts",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/anexy_xmas_gifts"
+      },
+      "geometry": {
+        "default": "geometry.anexy_xmas_gifts"
+      },
+      "render_controllers": [
+        "controller.render.anexy_xmas_body"
+      ]
+    }
+  }
+}

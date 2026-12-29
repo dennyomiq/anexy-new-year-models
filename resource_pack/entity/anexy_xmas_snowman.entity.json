@@ -1,0 +1,28 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "anexy:xmas_snowman",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/anexy_xmas_snowman"
+      },
+      "geometry": {
+        "default": "geometry.anexy_xmas_snowman"
+      },
+      "render_controllers": [
+        "controller.render.anexy_xmas_body"
+      ],
+      "animations": {
+        "idle": "animation.anexy_xmas_snowman.idle"
+      },
+      "scripts": {
+        "animate": [
+          "idle"
+        ]
+      }
+    }
+  }
+}
