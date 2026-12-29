@@ -1,0 +1,7 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:texture_set": {
+    "color": "anexy_xmas_lamp_glow",
+    "metalness_emissive_roughness": "anexy_xmas_lamp_glow_mer"
+  }
+}
