@@ -1,0 +1,37 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Anexy New Year Models",
+    "description": "New Year decorations: models and textures",
+    "uuid": "3e034244-11c1-4e50-8292-7adc34e9b0df",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      30
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "5358d45e-5b2f-43f8-a536-a49b5f3983c5",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "capabilities": [
+    "pbr"
+  ],
+  "metadata": {
+    "authors": [
+      "dennyomi"
+    ]
+  }
+}
