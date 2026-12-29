@@ -1,0 +1,44 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Anexy New Year Models",
+    "description": "New Year decorations: entities",
+    "uuid": "7e0705a7-14b3-472b-8873-1e5ab41ef56e",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      30
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "b474e0f0-601c-42cc-aa32-dc37eff38f1b",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "3e034244-11c1-4e50-8292-7adc34e9b0df",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "dennyomi"
+    ]
+  }
+}
