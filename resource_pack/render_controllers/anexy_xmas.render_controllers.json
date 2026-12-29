@@ -1,0 +1,100 @@
+{
+  "format_version": "1.8.0",
+  "render_controllers": {
+    "controller.render.anexy_xmas_glow": {
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "Material.glow"
+        }
+      ],
+      "textures": [
+        "Texture.glow"
+      ],
+      "part_visibility": [
+        {
+          "*": false
+        },
+        {
+          "glow*": true
+        }
+      ],
+      "ignore_lighting": true
+    },
+    "controller.render.anexy_xmas_a": {
+      "arrays": {
+        "textures": {
+          "Array.t": [
+            "Texture.dim",
+            "Texture.default"
+          ]
+        }
+      },
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Array.t[math.mod(q.life_time,2.4)<1.5 ? 1 : 0]"
+      ],
+      "part_visibility": [
+        {
+          "*": false
+        },
+        {
+          "glowa*": true
+        }
+      ],
+      "ignore_lighting": true
+    },
+    "controller.render.anexy_xmas_b": {
+      "arrays": {
+        "textures": {
+          "Array.t": [
+            "Texture.dim",
+            "Texture.default"
+          ]
+        }
+      },
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Array.t[math.mod(q.life_time+1.2,2.4)<1.5 ? 1 : 0]"
+      ],
+      "part_visibility": [
+        {
+          "*": false
+        },
+        {
+          "glowb*": true
+        }
+      ],
+      "ignore_lighting": true
+    },
+    "controller.render.anexy_xmas_body": {
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Texture.default"
+      ],
+      "part_visibility": [
+        {
+          "*": true
+        },
+        {
+          "glow*": false
+        }
+      ]
+    }
+  }
+}
