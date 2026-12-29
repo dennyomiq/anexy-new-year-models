@@ -1,0 +1,53 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.anexy_xmas_tree.idle": {
+      "loop": true,
+      "bones": {
+        "glowstar": {
+          "rotation": [
+            0,
+            "q.life_time*30",
+            0
+          ]
+        }
+      }
+    },
+    "animation.anexy_xmas_santa.idle": {
+      "loop": true,
+      "bones": {
+        "h": {
+          "rotation": [
+            "math.sin(q.life_time*70)*2",
+            "math.sin(q.life_time*35)*14",
+            0
+          ]
+        }
+      }
+    },
+    "animation.anexy_xmas_deer.idle": {
+      "loop": true,
+      "bones": {
+        "neck": {
+          "rotation": [
+            "math.sin(q.life_time*50)*3",
+            "math.sin(q.life_time*28)*12",
+            0
+          ]
+        }
+      }
+    },
+    "animation.anexy_xmas_snowman.idle": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            0,
+            "math.sin(q.life_time*30)*8",
+            "math.sin(q.life_time*45)*2"
+          ]
+        }
+      }
+    }
+  }
+}
